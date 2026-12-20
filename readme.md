@@ -1,1 +1,2 @@
-esta é uma aula sobre git
+# Meu primeiro projeto
+Esta é uma aula sobre Git.
